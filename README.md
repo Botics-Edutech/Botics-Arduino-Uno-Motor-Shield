@@ -1548,7 +1548,7 @@ SOFTWARE.
 
 <div align="center">
 
-### 🤖 Built with  Raunak Choudhary
+### 🤖 Built with (Botics)
 
 *From a custom PCB design to a published open-source library.*
 
