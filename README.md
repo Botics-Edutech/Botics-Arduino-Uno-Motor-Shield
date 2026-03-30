@@ -42,7 +42,7 @@ void loop()  { robot.forward(); }
 </div>
 
 
-## 🔷 What is Botic Shield V1?
+## 🔷 About Botic Shield V1?
 
 **Botic Shield V1** is a custom-designed Arduino shield created specifically for building 4-wheel differential-drive robots. It is a plug-on board that sits directly on top of an Arduino UNO or Nano and gives you complete control over 4 DC motors using a minimal number of Arduino I/O pins.
 
