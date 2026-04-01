@@ -42,7 +42,7 @@ void loop()  { robot.forward(); }
 </div>
 
 
-## 🔷 About Botic Shield V1?
+## 🔷 What is Botic Shield V1?
 
 **Botic Shield V1** is a custom-designed Arduino shield created specifically for building 4-wheel differential-drive robots. It is a plug-on board that sits directly on top of an Arduino UNO or Nano and gives you complete control over 4 DC motors using a minimal number of Arduino I/O pins.
 
@@ -57,11 +57,56 @@ This library (**BoticShieldV1**) is the official software companion for the shie
 - 🔹 **Efficient Pin Usage** with 74HC595 shift register — control 4 motors using only 3 Arduino I/O pins, leaving the rest free for sensors
 
 - 🔹 **Complete Robot Movement** — full directional support with simple, readable function calls:
-  - `robot.forward()`
-  - `robot.backward()`
-  - `robot.left()`
-  - `robot.right()`
-  - `robot.stop()`
+## Complete API
+
+### Basic Movement
+
+```cpp
+robot.forward();
+robot.backward();
+robot.left();
+robot.right();
+robot.stop();
+```
+
+---
+
+### Sharp Turns (Advanced)
+
+```cpp
+robot.sharpLeft();
+robot.sharpRight();
+```
+
+👉 Tank turn (zero radius)
+
+---
+
+### Advanced Control
+
+```cpp
+robot.brake();
+robot.leftForward();
+robot.rightForward();
+```
+
+---
+
+### Speed Control
+
+```cpp
+robot.setSpeed(200);
+int s = robot.getSpeed();
+```
+
+---
+
+### Timed Movement
+
+```cpp
+robot.moveFor('F', 2000);
+```
+
 
 - 🔹 **Built-in PWM Speed Control** — smooth and adjustable motion using hardware PWM, set any speed from 0 to 255 with `robot.setSpeed()`
 
@@ -1548,7 +1593,6 @@ SOFTWARE.
 
 <div align="center">
 
-### 🤖 Built with (Botics)
 
 *From a custom PCB design to a published open-source library.*
 
