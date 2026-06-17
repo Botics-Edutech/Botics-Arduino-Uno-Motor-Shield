@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1> BoticShieldV1</h1>
+<h1> Botic Arduino Uno Motor Shield</h1>
 
 <h3>Official Arduino Library for the Botic Shield V1</h3>
 
